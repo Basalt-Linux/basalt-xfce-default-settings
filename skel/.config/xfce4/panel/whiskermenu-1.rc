@@ -1,0 +1,9 @@
+button-icon=basalt-logo
+button-title=Basalt
+show-button-title=false
+menu-width=420
+menu-height=520
+recent-items-max=10
+favorites-in-recent=true
+position-search-alternate=true
+position-commands-alternate=true

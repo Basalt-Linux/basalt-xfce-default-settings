@@ -1,0 +1,24 @@
+name: Build package
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: apt-get update && apt-get install -y debhelper curl jq
+      - name: Build
+        run: ./build.sh
+      - name: Publish package
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag=package-$(date +%Y%m%d%H%M%S)
+          id=$(curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/releases -d "{\"tag_name\":\"$tag\",\"name\":\"$tag\"}" | jq -r .id)
+          for f in debs/*.deb; do curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" "https://uploads.github.com/repos/${{ github.repository }}/releases/$id/assets?name=$(basename $f)" --data-binary @$f; done

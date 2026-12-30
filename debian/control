@@ -1,0 +1,17 @@
+Source: basalt-xfce-default-settings
+Section: x11
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+
+Package: basalt-xfce-default-settings
+Architecture: all
+Depends: ${misc:Depends}, basalt-artwork, basalt-branding,
+ basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme,
+ xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman-plugin,
+ xfce4-pulseaudio-plugin, xfce4-power-manager
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
