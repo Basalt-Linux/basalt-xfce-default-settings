@@ -6,9 +6,9 @@ WALLPAPER="/usr/share/backgrounds/basalt-dawn.jpg"
 [ -f "$FLAG_FILE" ] && exit 0
 
 # Wait for xfdesktop to be ready (channel must exist)
-for i in 1 2 3 4 5; do
+for i in $(seq 1 50); do
     xfconf-query -c xfce4-desktop -p /backdrop -l 2>/dev/null | grep -q . && break
-    sleep 2
+    sleep 0.2
 done
 
 # Set backdrop image for all connected monitors
