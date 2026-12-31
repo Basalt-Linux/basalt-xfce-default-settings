@@ -1,4 +1,4 @@
-button-icon=basalt-logo
+button-icon=/usr/share/icons/hicolor/scalable/apps/basalt-logo.svg
 button-title=Basalt
 show-button-title=false
 menu-width=420

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Mousepad
+Comment=Text Editor
+Exec=/usr/bin/mousepad
+Icon=mousepad
+Categories=Utility;TextEditor;
+NoDisplay=true

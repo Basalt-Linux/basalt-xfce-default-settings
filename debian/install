@@ -1,1 +1,4 @@
 skel	etc
+applications	usr/share
+bin	usr
+autostart	etc/xdg

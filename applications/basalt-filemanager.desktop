@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=File Manager
+Comment=Browse the filesystem
+Exec=exo-open --launch FileManager
+Icon=thunar
+Categories=System;FileManager;
+NoDisplay=true
