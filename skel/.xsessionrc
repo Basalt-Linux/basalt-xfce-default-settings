@@ -1,0 +1,2 @@
+# Basalt Linux: panel clock shows AM/PM in English.
+export LC_TIME=en_US.UTF-8
