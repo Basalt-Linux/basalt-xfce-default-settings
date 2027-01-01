@@ -1,3 +1,9 @@
+basalt-xfce-default-settings (1.6) trixie; urgency=medium
+
+  * Bigger panel with clearer icons and light transparency.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 20:35:00 +0500
+
 basalt-xfce-default-settings (1.5) trixie; urgency=medium
 
   * Panel tray indicators, AM/PM clock and faster desktop start.
