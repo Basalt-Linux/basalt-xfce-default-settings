@@ -1,0 +1,13 @@
+#!/bin/sh
+# Tray indicator: shows whether the firewall is on. Click opens Firewall Configuration.
+while true; do
+  if grep -q "^ENABLED=yes" /etc/ufw/ufw.conf 2>/dev/null; then
+    icon="security-high"; text="Firewall: On"
+  else
+    icon="security-low"; text="Firewall: Off"
+  fi
+  yad --notification --image="$icon" --text="$text" --command="gufw" --listen < /dev/null &
+  pid=$!
+  sleep 60
+  kill $pid 2>/dev/null
+ done

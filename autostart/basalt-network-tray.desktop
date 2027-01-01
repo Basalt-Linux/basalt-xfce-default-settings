@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Network
+Exec=nm-applet
+Icon=network-wired
+Terminal=false
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=XFCE;

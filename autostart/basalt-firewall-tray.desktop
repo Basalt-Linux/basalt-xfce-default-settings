@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Firewall
+Exec=/usr/bin/basalt-firewall-indicator
+Icon=security-high
+Terminal=false
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=XFCE;

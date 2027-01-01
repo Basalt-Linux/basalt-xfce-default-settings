@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Clipboard
+Exec=xfce4-clipman
+Icon=edit-paste
+Terminal=false
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=XFCE;
