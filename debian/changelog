@@ -1,6 +1,7 @@
 basalt-xfce-default-settings (1.7) trixie; urgency=medium
 
   * Show AM/PM in English and the date in the panel clock.
+  * Dark theme by default, orange cursor everywhere.
 
  -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 20:40:00 +0500
 
