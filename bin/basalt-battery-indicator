@@ -1,0 +1,31 @@
+#!/bin/sh
+# Tray indicator: only on systems that have a battery (laptops).
+# Desktops and virtual machines have no BAT device, so nothing shows.
+while true; do
+  bat=""
+  for d in /sys/class/power_supply/BAT*; do
+    [ -d "$d" ] && bat="$d" && break
+  done
+  if [ -n "$bat" ]; then
+    cap=$(cat "$bat/capacity" 2>/dev/null || echo 0)
+    status=$(cat "$bat/status" 2>/dev/null || echo Unknown)
+    case "$status" in
+      Charging) icon="battery-good-charging" ;;
+      Full) icon="battery-full-charged" ;;
+      *)
+        if [ "$cap" -ge 90 ]; then icon="battery-full"
+        elif [ "$cap" -ge 60 ]; then icon="battery-good"
+        elif [ "$cap" -ge 30 ]; then icon="battery-medium"
+        elif [ "$cap" -ge 10 ]; then icon="battery-low"
+        else icon="battery-caution"; fi ;;
+    esac
+    yad --notification --image="$icon" \
+        --text="Battery: $cap% ($status)" \
+        --command="xfce4-power-manager-settings" --listen < /dev/null &
+    pid=$!
+    sleep 60
+    kill $pid 2>/dev/null
+  else
+    sleep 60
+  fi
+done

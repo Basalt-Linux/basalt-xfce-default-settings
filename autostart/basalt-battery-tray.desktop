@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Battery
+Exec=/usr/bin/basalt-battery-indicator
+Icon=battery-good
+Terminal=false
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=XFCE;
