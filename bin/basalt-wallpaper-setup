@@ -1,7 +1,7 @@
 #!/bin/bash
 
 FLAG_FILE="${HOME}/.config/basalt-wallpaper-setup.done"
-WALLPAPER="/usr/share/backgrounds/basalt-dawn.jpg"
+WALLPAPER="/usr/share/backgrounds/basalt-dusk.jpg"
 
 [ -f "$FLAG_FILE" ] && exit 0
 

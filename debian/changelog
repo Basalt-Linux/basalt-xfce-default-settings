@@ -1,3 +1,9 @@
+basalt-xfce-default-settings (1.8) trixie; urgency=medium
+
+  * Basalt Dusk is the default desktop wallpaper.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:16:00 +0500
+
 basalt-xfce-default-settings (1.7) trixie; urgency=medium
 
   * Show AM/PM in English and the date in the panel clock.
